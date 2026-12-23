@@ -1,0 +1,8 @@
+<!DOCTYPE html><meta charset=utf-8><style>body{margin:0;background:#0000}#o{width:max-content;position:relative}#o>svg{display:block}</style>
+<svg width=0 height=0 style="position:absolute"><filter id="ink" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="2" seed="4" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="4" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency=".012 .017" numOctaves="4" seed="9" result="n"/><feColorMatrix in="n" values="0 0 0 0 .99  0 0 0 0 .95  0 0 0 0 .84  0 1.1 0 0 -.5" result="wash"/><feComposite in="wash" in2="d" operator="in" result="w1"/>
+<feTurbulence type="fractalNoise" baseFrequency=".02 .014" numOctaves="4" seed="31" result="n2"/><feColorMatrix in="n2" values="0 0 0 0 .42  0 0 0 0 .22  0 0 0 0 .3  1.1 0 0 0 -.52" result="dark"/><feComposite in="dark" in2="d" operator="in" result="w2"/>
+<feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="2" seed="2" result="g"/><feColorMatrix in="g" values="0 0 0 0 .3  0 0 0 0 .2  0 0 0 0 .15  .4 0 0 0 -.19" result="gr"/><feComposite in="gr" in2="d" operator="in" result="w3"/>
+<feMerge><feMergeNode in="d"/><feMergeNode in="w1"/><feMergeNode in="w2"/><feMergeNode in="w3"/></feMerge></filter></svg>
+<div id="o"></div><script src="shapes.js"></script>

@@ -1,0 +1,3 @@
+// วาดฉากทั้งหมด: node scenes.js <playwright> <โฟลเดอร์ png> [ชื่อฉาก,...]
+const {chromium}=require(process.argv[2]),fs=require('fs');const L=(process.argv[4]||'lotus,khmer,ayut,arun,float,doi,phuket,sea,wood,awning').split(',');
+(async()=>{const b=await chromium.launch({executablePath:process.env.CH});let i=0;await Promise.all([1,2,3].map(async()=>{const p=await b.newPage();p.on('pageerror',e=>console.log(e.message));await p.goto('file://'+__dirname+'/scenes.html');while(i<L.length){const k=L[i++];try{const d=await p.evaluate(k=>k=='wood'?wood():k=='awning'?awning():paint(k),k);fs.writeFileSync(`${process.argv[3]}/${k}.png`,Buffer.from(d.split(',')[1],'base64'))}catch(e){console.log(k,e.message.slice(0,300))}}}));await b.close()})()

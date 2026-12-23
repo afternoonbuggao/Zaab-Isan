@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>แซ่บทั่วไทย</title>
+<meta name="claude:search" content="เกมทำอาหารอีสานแนวบริหารเวลา คล้าย Cooking Fever ผู้เล่นตำส้มตำ ย่างไก่ เสิร์ฟลูกค้าให้ทันใจ ท้าบอสทุก 3 ด่าน เก็บเหรียญอัปเกรดครัว แล้วพาร้านไปเปิดตามสถานที่ท่องเที่ยว 8 แห่งในไทย ภาพวาดมือแนวอนิเมะสีน้ำ มีเพลงประกอบทุกภาค เล่นได้ทั้งภาษาไทยและอังกฤษ A Thai Isan street-food cooking and time-management game with boss levels, upgrades and music, in Thai and English.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mali:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <section id="title" class="screen on">
+    <div class="pic" id="titlePic"></div>
+    <div class="langs"></div>
+    <claude-share class="share"></claude-share>
+    <div class="crowd" id="titleCrowd"></div>
+    <div class="front">
+      <h1 data-th="แซ่บทั่วไทย" data-en="Zaab Thailand">แซ่บทั่วไทย</h1>
+      <p data-th="พาครัวอีสานไปเปิดร้านทั่วประเทศ" data-en="Take your Isan kitchen across the country">พาครัวอีสานไปเปิดร้านทั่วประเทศ</p>
+      <button class="big" id="bStart">เริ่มเล่น</button>
+      <small data-th="เล่นแล้วไม่ได้ยินเพลง ให้เช็กระดับเสียงและปิดโหมดเงียบของเครื่อง" data-en="No music? Check your volume and turn off silent mode.">เล่นแล้วไม่ได้ยินเพลง ให้เช็กระดับเสียงและปิดโหมดเงียบของเครื่อง</small>
+    </div>
+  </section>
+
+  <section id="map" class="screen">
+    <header class="bar">
+      <h2 data-th="เลือกด่าน" data-en="Levels">เลือกด่าน</h2>
+      <span class="pill coins"></span>
+      <button class="ib" id="bSet" data-lth="ตั้งค่า" data-len="Settings" aria-label="ตั้งค่า"></button>
+      <button class="ib gold" id="bShop" data-lth="ร้านอัปเกรดครัว" data-len="Kitchen upgrades" aria-label="ร้านอัปเกรดครัว"></button>
+    </header>
+    <div id="places"></div>
+  </section>
+
+  <section id="play" class="screen">
+    <div id="hud">
+      <button class="ib" id="bPause" data-lth="พักเกม" data-len="Pause" aria-label="พักเกม"></button>
+      <span class="pill" id="hTime"></span>
+      <div id="goal"><i></i><b></b><span class="gs"></span></div>
+      <span class="pill" id="hLv"></span>
+    </div>
+    <div id="scene"><div id="bg"></div><div id="truck"></div><div id="lane"></div><div id="rain"></div><div id="awning"></div><div id="combo"></div><div id="ban" role="status"></div><div id="tip"></div></div>
+    <div id="feverbar"><button id="bFever"><i></i><b></b></button></div>
+    <div id="kitchen"></div>
+  </section>
+
+  <div id="fx"></div>
+  <div id="modal"><div id="card" role="dialog" aria-modal="true"></div></div>
+</div>
+<script src="art.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
