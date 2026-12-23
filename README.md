@@ -3,7 +3,11 @@
 เกมทำอาหารอีสานบนเว็บ เล่นได้ทั้งมือถือและคอม มีภาษาไทยและอังกฤษ
 An Isan street-food cooking game for the browser, in Thai and English.
 
-## เปิดเล่น / Run
+## เล่นเลย / Play
+
+https://afternoonbuggao.github.io/Zaab-Isan/
+
+## เปิดบนเครื่องตัวเอง / Run locally
 
 ไม่ต้องติดตั้งหรือ build / No install or build step:
 
